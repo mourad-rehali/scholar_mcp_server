@@ -1,0 +1,9 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+
+# Log files
+uvicorn.log
+
+# Environment variables
+.env

@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "scholar-mcp-server-py"
+version = "0.1.0"
+description = "Python clone of the scholar MCP server"
+authors = ["Jules"]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+fastapi = "^0.104.1"
+uvicorn = "^0.24.0"
+httpx = "^0.25.1"
+pydantic = "^2.5.2"
+python-dotenv = "^1.0.0"
+pytest = "^7.4.3"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
